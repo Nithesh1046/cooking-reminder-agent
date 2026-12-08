@@ -1,6 +1,6 @@
 # Python virtual environment
 .venv/
-
+data/*.docx
 # Python cache
 __pycache__/
 *.py[cod]
